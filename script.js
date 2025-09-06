@@ -38,8 +38,12 @@ const showWinner = (userWin,userChoice,compChoice)=>{
 
 const reset = () =>{
     resetContainer.addEventListener("click", ()=>{
-        userScore == 0;
-        compScore == 0;
+        userScore = 0;
+        compScore = 0;
+        userScorePara.innerText = 0;
+        compScorePara.innerText = 0;
+        msg.innerText = "Game Reset!";
+        msg.style.backgroundColor = "black";
     })
 }
 
@@ -65,6 +69,8 @@ const playGame = (userChoice) =>{
     showWinner(userWin,userChoice,compChoice);
     }
 }
+
+reset();
 
 choices.forEach((choice) =>{
     choice.addEventListener("click", ()=>{
